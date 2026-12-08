@@ -424,6 +424,29 @@
   transform: scale(1.03);
 }
 
+/* Website videos: desktop + mobile side by side */
+.cs-work-devices {
+  display: grid;
+  grid-template-columns: 3.2fr 1fr;
+  gap: 12px;
+  margin-top: 12px;
+  align-items: start;
+}
+
+.cs-device {
+  overflow: hidden;
+  background: #EFE6D8;
+}
+
+.cs-device video {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.cs-device--desktop { aspect-ratio: 16 / 9; }
+.cs-device--mobile  { aspect-ratio: 9 / 16; }
+
 /* ─────────────────────────────────────
    NEXT PROJECT
 ───────────────────────────────────── */
@@ -545,6 +568,16 @@
 
   .cs-work-pair {
     grid-template-columns: 1fr;
+  }
+
+  .cs-work-devices {
+    grid-template-columns: 1fr;
+  }
+
+  .cs-device--mobile {
+    width: 60%;
+    max-width: 320px;
+    margin: 0 auto;
   }
 }
 

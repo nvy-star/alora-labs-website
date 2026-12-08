@@ -164,7 +164,7 @@
     }
 
     /* ── 7. Pair items (2-col grids) ── */
-    var pairItems = document.querySelectorAll('.cs-work-pair-item');
+    var pairItems = document.querySelectorAll('.cs-work-pair-item, .cs-device');
     if (pairItems.length) {
       ScrollTrigger.batch(pairItems, {
         onEnter: function (batch) {
