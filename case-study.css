@@ -429,7 +429,6 @@
   display: grid;
   grid-template-columns: 3.2fr 1fr;
   gap: 12px;
-  margin-top: 12px;
   align-items: start;
 }
 
