@@ -345,6 +345,21 @@
   color: var(--ink);
 }
 
+.cs-work-link {
+  margin-left: 1.4em;
+  color: var(--bark);
+  text-decoration: none;
+  text-transform: lowercase;
+  letter-spacing: 0.12em;
+  border-bottom: 1px solid currentColor;
+  padding-bottom: 1px;
+  transition: color 0.3s ease;
+}
+
+.cs-work-link:hover {
+  color: var(--ink);
+}
+
 .cs-work-count {
   font-family: var(--font-body);
   font-size: var(--size-label);
