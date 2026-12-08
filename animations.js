@@ -231,7 +231,7 @@ function initHeroReveal() {
     subtitle.style.opacity = '1';
     
     // Split into lines for staggered reveal
-    const text = subtitle.textContent;
+    const text = subtitle.textContent.trim();
     const lines = text.split('. ').map(line => line + (line.endsWith('.') ? '' : '.'));
     subtitle.innerHTML = lines
       .map(line => `<span class="subtitle-line">${line}</span>`)
