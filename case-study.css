@@ -613,3 +613,23 @@
 .cs-work-single--natural img {
   height: auto;
 }
+
+/* Image + short note side by side */
+.cs-work-pair--note {
+  align-items: center;
+}
+
+.cs-work-note {
+  padding: 0 clamp(1rem, 5vw, 5rem);
+}
+
+.cs-work-note .cs-overview-label {
+  display: block;
+  margin-bottom: 1.2em;
+}
+
+@media (max-width: 768px) {
+  .cs-work-note {
+    padding: 1.5rem 0 0;
+  }
+}
