@@ -15,6 +15,7 @@ Static HTML/CSS/JS website for Alora Labs studio. No build system or bundler req
 | `services.html` | Services |
 | `portfolio.html` | Portfolio |
 | `contact.html` | Contact |
+| `canadian-shield.html` | Case Study — Canadian Shield Windows & Doors |
 | `kimberly-capone.html` | Case Study — Kimberly Capone Interior Design |
 | `forma-vintage.html` | Case Study — Forma Vintage |
 | `generations-marketplace.html` | Case Study — Generations Marketplace |

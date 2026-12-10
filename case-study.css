@@ -604,3 +604,12 @@
     grid-template-columns: 100px 1fr;
   }
 }
+
+/* Single image shown at its own proportions (no crop) */
+.cs-work-single--natural {
+  max-height: none;
+}
+
+.cs-work-single--natural img {
+  height: auto;
+}

@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Canadian Shield Windows &amp; Doors — Alora Labs</title>
+    <meta name="description" content="Brand identity, website, social strategy and design collateral for Canadian Shield Windows &amp; Doors, a windows and doors installer serving the GTA, Hamilton and Niagara.">
+    <meta name="robots" content="index, follow">
+    <link rel="icon" type="image/x-icon" href="favicon_io/favicon.ico">
+    <link rel="icon" type="image/png" sizes="32x32" href="favicon_io/favicon-32x32.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="favicon_io/apple-touch-icon.png">
+    <link rel="manifest" href="favicon_io/site.webmanifest">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Averia+Serif+Libre:ital,wght@0,300;0,400;0,700;1,300;1,400;1,700&family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="pages.css">
+    <link rel="stylesheet" href="case-study.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>
+    <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.14/bundled/lenis.min.js" defer></script>
+</head>
+<body>
+    <div class="announcement-banner" id="announcement-banner" role="banner">
+        <p class="announcement-text">Now booking for January &amp; February 2027</p>
+        <button class="announcement-close" id="announcement-close" aria-label="Close announcement">✕</button>
+    </div>
+    <div class="cursor-ring" aria-hidden="true"></div>
+    <div class="cursor-dot"  aria-hidden="true"></div>
+    <canvas id="grain-canvas" aria-hidden="true"></canvas>
+    <div class="pt-top"    aria-hidden="true"></div>
+    <div class="pt-bottom" aria-hidden="true"></div>
+
+    <div class="page-wrap">
+
+    <nav class="nav">
+        <div class="nav-container">
+            <a href="index.html" class="logo"><span class="logo-text">Alora Labs</span></a>
+            <div class="nav-links">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="about.html" class="nav-link">About</a>
+                <a href="services.html" class="nav-link">Services</a>
+                <a href="portfolio.html" class="nav-link active">Portfolio</a>
+            </div>
+            <a href="contact.html" class="nav-contact-btn">Contact Us</a>
+            <button class="nav-hamburger" id="nav-hamburger" aria-label="Open menu" aria-expanded="false">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Mobile menu drawer -->
+    <div class="nav-drawer" id="nav-drawer" aria-hidden="true">
+        <div class="nav-drawer-inner">
+            <a href="index.html" class="nav-drawer-link">Home</a>
+            <a href="about.html" class="nav-drawer-link">About</a>
+            <a href="services.html" class="nav-drawer-link">Services</a>
+            <a href="portfolio.html" class="nav-drawer-link">Portfolio</a>
+            <a href="contact.html" class="nav-drawer-link nav-drawer-cta">Contact Us</a>
+        </div>
+    </div>
+    <div class="nav-drawer-backdrop" id="nav-drawer-backdrop"></div>
+
+    <!-- Hero -->
+    <section class="cs-hero">
+        <img src="Images/Case%20studies/Canadian%20Shield/canadian-shield-hero.jpg" alt="Brick home with black windows and an arched entry door, from the Canadian Shield website" class="cs-hero-img">
+        <div class="cs-hero-overlay"></div>
+        <div class="cs-hero-content">
+            <div class="cs-hero-left">
+                <span class="cs-hero-service">Brand Identity · Web Design · Social · Collateral</span>
+                <h1 class="cs-hero-client">Canadian<br>Shield</h1>
+            </div>
+            <div class="cs-hero-right">
+                <span class="cs-hero-year">2026 – Present</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Breadcrumb -->
+    <div class="cs-breadcrumb">
+        <div class="container">
+            <div class="cs-breadcrumb-inner">
+                <a href="portfolio.html">Portfolio</a>
+                <span class="cs-breadcrumb-sep">—</span>
+                <span class="cs-breadcrumb-current">Canadian Shield Windows &amp; Doors</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Overview -->
+    <section class="cs-overview">
+        <div class="container">
+            <div class="cs-overview-grid">
+                <div class="cs-overview-text">
+                    <span class="cs-overview-label">Overview</span>
+                    <h2 class="cs-overview-headline">Strong, clean and fully Canadian.</h2>
+                    <p class="cs-overview-body">
+                        Canadian Shield Windows &amp; Doors is a small, tight-knit team. Customers deal with one crew from the first measurement to the final install, and every unit they put in is made in Canada. Their clients notice that, and they care about it, so it had to sit at the heart of the brand.
+                    </p>
+                    <p class="cs-overview-body" style="margin-top: 1.2em;">
+                        The logo took a few rounds to get right. We wanted something that felt like them, not like every other window company. Once the shield came in, it clicked: protection, strength, a line held against a Canadian winter. Inside it sit a window, an open door and a maple leaf. The palette pairs Canadian red with a deep navy, grounded by warm neutrals. Bold, but clean.
+                    </p>
+                    <p class="cs-overview-body" style="margin-top: 1.2em;">
+                        From there, the brand carried into everything else. The website gives anyone who lands on it everything they need to choose Canadian Shield, with their past work front and centre. On social, the strategy is to educate, show the work and walk people through what working with them actually looks like. The business cards and the rest of the collateral all come back to the same core: bold, clean, strong.
+                    </p>
+                </div>
+                <div class="cs-meta">
+                    <div class="cs-meta-row">
+                        <span class="cs-meta-label">Client</span>
+                        <span class="cs-meta-value">Canadian Shield Windows &amp; Doors</span>
+                    </div>
+                    <div class="cs-meta-row">
+                        <span class="cs-meta-label">Services</span>
+                        <span class="cs-meta-value">Brand Identity, Logo &amp; Wordmark, Colour Palette, Web Design (Desktop + Mobile), Social Strategy, Content Creation, Design Collateral</span>
+                    </div>
+                    <div class="cs-meta-row">
+                        <span class="cs-meta-label">Year</span>
+                        <span class="cs-meta-value">2026 – Present</span>
+                    </div>
+                    <div class="cs-meta-row">
+                        <span class="cs-meta-label">Scope</span>
+                        <span class="cs-meta-value">Foundation Launch + Growth Marketing Retainer</span>
+                    </div>
+                    <div class="cs-meta-row">
+                        <span class="cs-meta-label">Region</span>
+                        <span class="cs-meta-value">GTA · Hamilton · Niagara</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Branding -->
+    <section class="cs-work-section">
+        <div class="container">
+            <div class="cs-work-header">
+                <span class="cs-work-label">Branding</span>
+                <span class="cs-work-count">01</span>
+            </div>
+            <div class="cs-work-pair">
+                <div class="cs-work-pair-item">
+                    <img src="Images/Case%20studies/Canadian%20Shield/Branding/canadian-shield-title.jpg" alt="Canadian Shield Windows &amp; Doors case study title with the shield logo">
+                </div>
+                <div class="cs-work-pair-item">
+                    <img src="Images/Case%20studies/Canadian%20Shield/Branding/canadian-shield-identity.jpg" alt="Canadian Shield colour palette and the shield logo in reversed and full colour">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Website -->
+    <section class="cs-work-section">
+        <div class="container">
+            <div class="cs-work-header">
+                <span class="cs-work-label">Website <a href="https://www.canadianshieldwd.ca" target="_blank" rel="noopener" class="cs-work-link">www.canadianshieldwd.ca&nbsp;&#8599;</a></span>
+                <span class="cs-work-count">02</span>
+            </div>
+            <div class="cs-work-pair">
+                <div class="cs-work-pair-item">
+                    <img src="Images/Case%20studies/Canadian%20Shield/Website/canadian-shield-website-desktop.jpg" alt="Canadian Shield website homepage on desktop">
+                </div>
+                <div class="cs-work-pair-item">
+                    <img src="Images/Case%20studies/Canadian%20Shield/Website/canadian-shield-website-mobile.jpg" alt="Canadian Shield website on mobile: home, process and doors">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Design Collateral -->
+    <section class="cs-work-section">
+        <div class="container">
+            <div class="cs-work-header">
+                <span class="cs-work-label">Design Collateral</span>
+                <span class="cs-work-count">03</span>
+            </div>
+            <div class="cs-work-single cs-work-single--natural">
+                <img src="Images/Case%20studies/Canadian%20Shield/Design%20Collateral/canadian-shield-business-cards.jpg" alt="Canadian Shield business cards, front and back">
+            </div>
+        </div>
+    </section>
+
+    <!-- Social -->
+    <section class="cs-work-section">
+        <div class="container">
+            <div class="cs-work-header">
+                <span class="cs-work-label">Social Strategy &amp; Content</span>
+                <span class="cs-work-count">04</span>
+            </div>
+            <div class="cs-work-pair">
+                <div class="cs-work-pair-item">
+                    <img src="Images/Case%20studies/Canadian%20Shield/Social%20Media/canadian-shield-social.jpg" alt="Canadian Shield Instagram launch grid on a paper background">
+                </div>
+                <div class="cs-work-pair-item">
+                    <img src="Images/Case%20studies/Canadian%20Shield/Social%20Media/canadian-shield-launch-grid.jpg" alt="Canadian Shield Instagram posts: warranty, bay vs bow, custom shapes, process and doors">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Next Project -->
+    <a href="kimberly-capone.html" class="cs-next">
+        <div class="cs-next-text">
+            <span class="cs-next-eyebrow">Next Project</span>
+            <h2 class="cs-next-title">Kimberly Capone<br>Interior Design</h2>
+            <span class="cs-next-cta">View Case Study →</span>
+        </div>
+        <div class="cs-next-img">
+            <img src="Images/Case%20studies/Kimmberly%20Capone/Photography/Hero1.jpg" alt="Kimberly Capone Interior Design">
+        </div>
+    </a>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-top">
+                <div class="footer-brand">
+                    <img src="Alora-&-Forma-branding.png" alt="Alora Labs" class="footer-logo-img">
+                    <p class="footer-tagline">Boutique creative & marketing studio<br>based in Paris, Ontario.</p>
+                </div>
+                <div>
+                    <p class="footer-col-title">Studio</p>
+                    <div class="footer-col-links">
+                        <a href="about.html" class="footer-link">About</a>
+                        <a href="services.html" class="footer-link">Services</a>
+                        <a href="portfolio.html" class="footer-link">Portfolio</a>
+                        <a href="contact.html" class="footer-link">Contact</a>
+                    </div>
+                </div>
+                <div>
+                    <p class="footer-col-title">Connect</p>
+                    <div class="footer-col-links">
+                        <a href="https://instagram.com/aloralabsstudio" class="footer-link" target="_blank" rel="noopener">Instagram</a>
+                        <a href="mailto:hello@aloralabs.xyz" class="footer-link">Email Us</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p class="footer-copy">© 2026 Alora Labs. All rights reserved.</p>
+                <div class="footer-social">
+                    <a href="https://instagram.com/aloralabsstudio" class="footer-social-link" target="_blank" rel="noopener">Instagram</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    </div>
+    <script src="script.js"></script>
+    <script src="animations.js" defer></script>
+    <script src="case-study.js" defer></script>
+</body>
+</html>
