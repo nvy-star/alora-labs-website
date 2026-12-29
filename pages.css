@@ -294,9 +294,9 @@
 
 .svc-panel-about {
     font-family: var(--font-body);
-    font-size: var(--size-sm);
+    font-size: var(--size-md);
     font-weight: 300;
-    color: var(--bark);
+    color: var(--charcoal);
     line-height: 1.9;
     margin-bottom: 2rem;
     max-width: 400px;
@@ -329,6 +329,43 @@
     top: 0.6rem;
     color: var(--timber);
     font-size: var(--size-xs);
+}
+
+/* Social media options + small notes */
+
+.svc-options { max-width: 420px; }
+
+.svc-option {
+    padding: 0.95rem 0;
+    border-top: var(--line-light);
+}
+
+.svc-option:last-child { border-bottom: var(--line-light); }
+
+.svc-option dt {
+    font-family: var(--font-display);
+    font-size: 1.15rem;
+    color: var(--ink);
+    margin-bottom: 0.25rem;
+}
+
+.svc-option dd {
+    margin: 0;
+    font-family: var(--font-body);
+    font-size: var(--size-md);
+    line-height: 1.6;
+    color: var(--charcoal);
+}
+
+.svc-option--all dt { color: var(--timber); font-style: italic; }
+
+.svc-panel-note {
+    margin-top: 1.5rem;
+    max-width: 400px;
+    font-family: var(--font-body);
+    font-size: var(--size-md);
+    line-height: 1.6;
+    color: var(--timber);
 }
 
 /* ─── Mobile ────────────────────────────────── */
